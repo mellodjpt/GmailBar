@@ -52,6 +52,14 @@ O resultado: a app passa de ~1,2GB sempre ligados para uns 20-30MB quando está 
 
 ## Instalar
 
+### Opção 1: descarregar já compilado
+
+1. Vai a [Releases](https://github.com/mellodjpt/GmailBar/releases/latest) e descarrega o `GmailBar-v1.0.0.zip`
+2. Descompacta e arrasta o `GmailBar.app` para `/Applications`
+3. Abre a app
+
+### Opção 2: compilar a partir do código
+
 ```bash
 git clone https://github.com/mellodjpt/GmailBar.git
 cd GmailBar
@@ -60,7 +68,7 @@ cp -R GmailBar.app /Applications/
 open /Applications/GmailBar.app
 ```
 
-A app é assinada localmente ("ad-hoc", sem certificado pago da Apple), por isso da primeira vez que a abrires o macOS pode bloquear. Faz Control-clique no ícone → "Abrir", ou corre:
+Em qualquer uma das opções: a app é assinada localmente ("ad-hoc", sem certificado pago da Apple), por isso da primeira vez que a abrires o macOS pode bloquear. Faz Control-clique no ícone → "Abrir", ou corre:
 
 ```bash
 xattr -cr /Applications/GmailBar.app
