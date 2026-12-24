@@ -7,8 +7,9 @@ Cliente nativo de Gmail para a barra de menu do macOS — leve, sem ícone na Do
 <br clear="left"/>
 
 <p align="center">
-  <img src="assets/screenshot-menubar.png" width="420" alt="Ícone do GmailBar na barra de menu" /><br/>
-  <sub>Ícone na barra de menu</sub>
+  <img src="assets/screenshot-menubar.png" width="420" alt="Ícone do GmailBar na barra de menu" />
+  <img src="assets/screenshot-menubar-unread.png" width="420" alt="Ícone do GmailBar a vermelho com emails por ler" /><br/>
+  <sub>Ícone na barra de menu — normal e com emails por ler</sub>
 </p>
 
 <p align="center">
