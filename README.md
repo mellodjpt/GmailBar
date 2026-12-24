@@ -1,6 +1,20 @@
 # GmailBar
 
+<img src="assets/icon.png" width="128" alt="Ícone do GmailBar" align="left" />
+
 Cliente nativo de Gmail para a barra de menu do macOS — leve, sem ícone na Dock, com notificações nativas e pré-visualização do email.
+
+<br clear="left"/>
+
+<p align="center">
+  <img src="assets/screenshot-menubar.png" width="420" alt="Ícone do GmailBar na barra de menu" /><br/>
+  <sub>Ícone na barra de menu</sub>
+</p>
+
+<p align="center">
+  <img src="assets/screenshot-window.png" width="420" alt="Janela do GmailBar aberta" /><br/>
+  <sub>Janela aberta a partir do ícone (conteúdo dos emails ocultado neste exemplo)</sub>
+</p>
 
 ## Porquê
 
