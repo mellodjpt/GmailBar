@@ -1,0 +1,7 @@
+GmailBar.app/
+GmailBar.zip
+AppIcon.iconset/
+render_icon
+icon_1024.png
+*.o
+.DS_Store
