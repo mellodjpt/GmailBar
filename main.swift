@@ -163,8 +163,14 @@ final class AppDelegate: NSObject, NSApplicationDelegate, WKNavigationDelegate, 
             NSLog("[GmailBar] email novo detetado via feed (unread %d > %d)", fullCount, lastUnreadCount)
             sendNewMailNotification(unread: fullCount, sender: latest.sender, subject: latest.subject, snippet: latest.snippet, openURL: latest.link)
         }
-        lastUnreadCount = fullCount
-        updateStatusIcon(unread: fullCount)
+
+        // Só mexe no botão da barra de menu quando a contagem muda: reatribuir a imagem/título a
+        // cada verificação (mesmo sem alterações) pode coincidir com um clique do utilizador e fazer
+        // com que esse clique seja perdido (só resolvido no clique seguinte).
+        if fullCount != lastUnreadCount {
+            lastUnreadCount = fullCount
+            updateStatusIcon(unread: fullCount)
+        }
     }
 
     // MARK: - Status item (ícone na barra de menu)
